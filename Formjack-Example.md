@@ -166,9 +166,10 @@ include 'forms.php';
 
 if ( $_SERVER['REQUEST_METHOD'] == 'POST' ) {
     $contact->bind($_POST);
-    var_dump($contact->getFieldValues());
     if ($contact->isValid()) {
-        echo "<h1>Success</h1>";
+        echo '<pre>';
+        var_dump($contact->getFieldValues());
+        echo '</pre>';
     } else {
         echo '<pre>';
         var_dump($contact->getErrors());
