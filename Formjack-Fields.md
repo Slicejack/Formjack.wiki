@@ -1,5 +1,3 @@
-# Formjack Fields
-
 ## TextField
 
 ```
