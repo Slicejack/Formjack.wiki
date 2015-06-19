@@ -156,3 +156,48 @@ $contact = new Form(array(
     )
 ));
 ```
+
+Index.php file example which represents the app view:
+
+```
+<?php
+
+include 'forms.php';
+
+if ( $_SERVER['REQUEST_METHOD'] == 'POST' ) {
+    $contact->bind($_POST);
+    var_dump($contact->getFieldValues());
+    if ($contact->isValid()) {
+        echo "<h1>Success</h1>";
+    } else {
+        echo '<pre>';
+        var_dump($contact->getErrors());
+        echo '</pre>';
+    }
+}
+
+?>
+
+<form action="index.php" method="POST">
+    <label>Full name:</label><br />
+    <?php $contact->renderField('name'); ?><br /><br />
+    <label>Email address:</label><br />
+    <?php $contact->renderField('email'); ?><br /><br />
+    <label>Phone number:</label><br />
+    <?php $contact->renderField('phone'); ?><br /><br />
+    <label>Age:</label><br />
+    <?php $contact->renderField('age'); ?><br /><br />
+    <label>Company VAT:</label><br />
+    <?php $contact->renderField('vat_number'); ?><br /><br />
+    <label>Preferred languages:</label><br />
+    <?php $contact->renderField('langs'); ?><br /><br />
+    <label>Gender:</label><br />
+    <?php $contact->renderField('gender'); ?><br /><br />
+    <label>What are you:</label><br />
+    <?php $contact->renderField('what_are_you'); ?><br /><br />
+    <label>Comment:</label><br />
+    <?php $contact->renderField('comment'); ?><br /><br />
+    <?php $contact->renderField('terms'); ?> Accept Terms<br /><br />
+    <input type="submit" value="Send" />
+</form>
+```
