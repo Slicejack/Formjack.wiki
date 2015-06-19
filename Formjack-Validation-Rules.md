@@ -1,6 +1,3 @@
-## Formjack Validation Rules
-
-
 ## NotEmpty
 
 ```
