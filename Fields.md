@@ -433,7 +433,7 @@ Default: `array()`
 ## Available options:
 
 * **label** *(string)*  
-Field label.  
+Field group label.  
 Default: `''`
 
 * **choices** *(array)*  
@@ -474,7 +474,7 @@ Default: `array()`
 ## Available options:
 
 * **label** *(string)*  
-Field label.  
+Field group label.  
 Default: `''`
 
 * **choices** *(array)*  
