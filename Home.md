@@ -4,4 +4,4 @@ If this is your first time using the Formjack library you should first read the 
 
 Otherwise, you can read more about:
 * [Fields](https://github.com/Slicejack/Formjack/wiki/Fields)
-* [Validation Rules](https://github.com/Slicejack/Formjack/wiki/Validation)
+* [Validation](https://github.com/Slicejack/Formjack/wiki/Validation)
