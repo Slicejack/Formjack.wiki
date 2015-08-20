@@ -1,267 +1,427 @@
-## TextField
+# TextField
+
+## Usage:
 
 ```
 <?php
 
 use Formjack\Field\TextField;
 
-// ...
-
 $form->addField(new TextField($name, $options, $rules));
-
-// ...
 ```
 
-### Arguments:
+## Parameters:
 
-* **$name** (required/string): Field name
-* **$options** (optional/array): Array of field options
-* **$rules** (optional/array): Array of rules
+* **$name** *(string) (required)*  
+Field name
 
-### Options:
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
 
-**value** (string):
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
 
-* Defines the default (initial) field value
-* Default value: `null`
+## Available options:
 
-**attributes** (array):
+* **value** *(string)*  
+Initial field value.  
+Default: `''`
 
-* Array of key => value pairs where the key is the field attribute and the value is the actual attribute value
-* Default value: `array()`
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
 
+# EmailField
 
-## EmailField
+## Usage:
 
 ```
 <?php
 
 use Formjack\Field\EmailField;
 
-// ...
-
 $form->addField(new EmailField($name, $options, $rules));
-
-// ...
 ```
 
-### Arguments:
+## Parameters:
 
-* **$name** (required/string): Field name
-* **$options** (optional/array): Array of field options
-* **$rules** (optional/array): Array of rules
+* **$name** *(string) (required)*  
+Field name
 
-### Options:
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
 
-**value** (string):
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
 
-* Defines the default (initial) field value
-* Default value: `null`
+## Available options:
 
-**attributes** (array):
+* **value** *(string)*  
+Initial field value.  
+Default: `''`
 
-* Array of key => value pairs where the key is the field attribute and the value is the actual attribute value
-* Default value: `array()`
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
 
-## NumberField
+# NumberField
 
 ```
 <?php
 
 use Formjack\Field\NumberField;
 
-// ...
-
 $form->addField(new NumberField($name, $options, $rules));
-
-// ...
 ```
 
-### Arguments:
+## Parameters:
 
-* **$name** (required/string): Field name
-* **$options** (optional/array): Array of field options
-* **$rules** (optional/array): Array of rules
+* **$name** *(string) (required)*  
+Field name
 
-### Options:
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
 
-**value** (string):
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
 
-* Defines the default (initial) field value
-* Default value: `null`
+## Available options:
 
-**attributes** (array):
+* **value** *(string)*  
+Initial field value.  
+Default: `''`
 
-* Array of key => value pairs where the key is the field attribute and the value is the actual attribute value
-* Default value: `array()`
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
 
-## PasswordField
+# PasswordField
 
 ```
 <?php
 
 use Formjack\Field\PasswordField;
 
-// ...
-
 $form->addField(new PasswordField($name, $options, $rules));
-
-// ...
 ```
 
-### Arguments:
+## Parameters:
 
-* **$name** (required/string): Field name
-* **$options** (optional/array): Array of field options
-* **$rules** (optional/array): Array of rules
+* **$name** *(string) (required)*  
+Field name
 
-### Options:
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
 
-**value** (string):
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
 
-* Defines the default (initial) field value
-* Default value: `null`
+## Available options:
 
-**attributes** (array):
+* **value** *(string)*  
+Initial field value.  
+Default: `''`
 
-* Array of key => value pairs where the key is the field attribute and the value is the actual attribute value
-* Default value: `array()`
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
 
-## TextareaField
+# TextareaField
 
 ```
 <?php
 
 use Formjack\Field\TextareaField;
 
-// ...
 $form->addField(new TextareaField($name, $options, $rules));
-
-// ...
 ```
 
-### Arguments:
+## Parameters:
 
-* **$name** (required/string): Field name
-* **$options** (optional/array): Array of field options
-* **$rules** (optional/array): Array of rules
+* **$name** *(string) (required)*  
+Field name
 
-### Options:
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
 
-**value** (string):
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
 
-* Defines the default (initial) field value
-* Default value: `null`
+## Available options:
 
-**attributes** (array):
+* **value** *(string)*  
+Initial field value.  
+Default: `''`
 
-* Array of key => value pairs where the key is the field attribute and the value is the actual attribute value
-* Default value: `array()`
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
 
-## SelectField
+# SelectField
 
 ```
 <?php
 
 use Formjack\Field\SelectField;
 
-// ...
 $form->addField(new SelectField($name, $options, $rules));
-
-// ...
 ```
 
-### Arguments:
+## Parameters:
 
-* **$name** (required/string): Field name
-* **$options** (optional/array): Array of field options
-* **$rules** (optional/array): Array of rules
+* **$name** *(string) (required)*  
+Field name
 
-### Options:
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
 
-**multiselect** (bool):
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
 
-* Used to define where there the select field is a multi select field
-* Default value: `false`
+## Available options:
 
-**choices** (string):
+* **multiselect** *(bool)*  
+Enable/disable multiselect.  
+Default: `false`
 
-* Array of choices where the key is the submitted value and the value is a description/label/text shown in the list
-* Default value: `array()`
+* **choices** *(string|null)*  
+Array of `'key' => 'value'` pairs where key represents the value that will be submited while value represents the choice label.  
+Default `array()`
 
-**value** (string|array)
+* **value** *(array|string|null)*  
+Preselected value. If `multiselect` is set to `true` you can also specify an array of preselected values.  
+Default: `''`
 
-* Sets the initial (default) value. If field is a multi select field you can specify an array of defaults.
-* Default value: `null`
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
 
-**attributes** (array):
-
-* Array of key => value pairs where the key is the field attribute and the value is the actual attribute value
-* Default value: `array()`
-
-## RadioGroup
+# CountrySelectField
 
 ```
 <?php
 
-use Formjack\Field\RadioGroup;
+use Formjack\Field\CountrySelectField;
 
-// ...
-$form->addField(new RadioGroup($name, $options, $rules));
-
-// ...
+$form->addField(new CountrySelectField($name, $options, $rules));
 ```
 
-### Arguments:
+## Parameters:
 
-* **$name** (required/string): Field name
-* **$options** (optional/array): Array of field options
-* **$rules** (optional/array): Array of rules
+* **$name** *(string) (required)*  
+Field name
 
-### Options:
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
 
-**choices** (string):
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
 
-* Array of choices where the key is the submitted value and the value is a description/label/text shown in the list
-* Default value: `array()`
+## Available options:
 
-**value** (string)
+* **multiselect** *(bool)*  
+Enable/disable multiselect.  
+Default: `false`
 
-* Defines the default (initial) field value
-* Default value: `null`
+* **value** *(array|string|null)*  
+Preselected value. If `multiselect` is set to `true` you can also specify an array of preselected values.  
+Default: `''`
 
-**attributes** (array):
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
 
-* Array of key => value pairs where the key is the field attribute and the value is the actual attribute value
-* Default value: `array()`
+# StateSelectField
 
-## CheckboxField
+```
+<?php
+
+use Formjack\Field\StateSelectField;
+
+$form->addField(new StateSelectField($name, $options, $rules));
+```
+
+## Parameters:
+
+* **$name** *(string) (required)*  
+Field name
+
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
+
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
+
+## Available options:
+
+* **multiselect** *(bool)*  
+Enable/disable multiselect.  
+Default: `false`
+
+* **value** *(array|string|null)*  
+Preselected value. If `multiselect` is set to `true` you can also specify an array of preselected values.  
+Default: `''`
+
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
+
+# ProvinceSelectField
+
+```
+<?php
+
+use Formjack\Field\ProvinceSelectField;
+
+$form->addField(new ProvinceSelectField($name, $options, $rules));
+```
+
+## Parameters:
+
+* **$name** *(string) (required)*  
+Field name
+
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
+
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
+
+## Available options:
+
+* **multiselect** *(bool)*  
+Enable/disable multiselect.  
+Default: `false`
+
+* **value** *(array|string|null)*  
+Preselected value. If `multiselect` is set to `true` you can also specify an array of preselected values.  
+Default: `''`
+
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
+
+# CheckboxField
 
 ```
 <?php
 
 use Formjack\Field\CheckboxField;
 
-// ...
 $form->addField(new CheckboxField($name, $options, $rules));
-
-// ...
 ```
 
-### Arguments:
+## Parameters:
 
-* **$name** (required/string): Field name
-* **$options** (optional/array): Array of field options
-* **$rules** (optional/array): Array of rules
+* **$name** *(string) (required)*  
+Field name
 
-### Options:
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
 
-**value** (bool)
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
 
-* If `false` checkbox will be unselected by default. If `true` checkbox will be selected by default
-* Default value: `false`
+## Available options:
 
-**attributes** (array):
+* **value** (bool)  
+Initial value.  
+Default: `false`
 
-* Array of key => value pairs where the key is the field attribute and the value is the actual attribute value
-* Default value: `array()`
+* **attributes** (array)  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
+
+# CheckboxGroup
+
+```
+<?php
+
+use Formjack\Field\CheckboxGroup;
+
+$form->addField(new CheckboxGroup($name, $options, $rules));
+```
+
+## Parameters:
+
+* **$name** *(string) (required)*  
+Field name
+
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
+
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
+
+## Available options:
+
+* **choices** *(array)*  
+Array of `'key' => 'value'` pairs where key represents the value that will be submited while value represents the choice label.  
+Default `array()`
+
+* **value** *(array|string|null)*  
+Preselected value(s).  
+Default: `array()`
+
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
+
+# RadioGroup
+
+```
+<?php
+
+use Formjack\Field\RadioGroup;
+
+$form->addField(new RadioGroup($name, $options, $rules));
+```
+
+## Parameters:
+
+* **$name** *(string) (required)*  
+Field name
+
+* **$options** *(array) (optional)*  
+Array of field options  
+Default: `array()`
+
+* **$rules** *(array) (optional)*  
+Array of validation rules  
+Default: `array()`
+
+## Available options:
+
+* **choices** *(array)*  
+Array of `'key' => 'value'` pairs where key represents the value that will be submited while value represents the choice label.  
+Default `array()`
+
+* **value** *(string|null)*  
+Preselected value.
+Default: `null`
+
+* **attributes** *(array)*  
+Array of `'key' => 'value'` pairs where key is the field attribute and value is the actual attribute value.  
+Default: `array()`
