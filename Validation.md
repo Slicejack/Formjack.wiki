@@ -1,4 +1,4 @@
-## NotEmpty
+# NotEmpty
 
 ```
 <?php
@@ -6,51 +6,30 @@
 use Formjack\Rule\NotEmpty;
 
 $rules = array(
-  new NotEmpty($invalidMessage = '', $negate = false)
+	new NotEmpty($invalidMessage, $negate)
 );
-
 ```
 
-### Arguments:
+## Description:
 
-* **$invalidMessage** (optional/string): Message that will describe the validation error.
-* **$negate** (optional/bool): If `true` rule will be negated. Default: `false`.
+Checks whether the given value is empty or not.
 
-### Description:
+## Parameters:
 
-Checks if the value is empty or not.
+* **$invalidMessage** *(string) (optional)*  
+Message that will describe the validation error.  
+Default: `''`
 
-### Invalid when:
+* **$negate** *(bool) (optional)*  
+Inverse logic.  
+Default: `false`
 
-Field value is empty when `$negate` is set to `false`.
+## Returns:
 
-## Checked
+Returns `true` if the given value is not empty. Returns `false` otherwise.  
+**NOTE**: If `$negate` is set to `true` return value will be negated.
 
-```
-<?php
-
-use Formjack\Rule\Checked;
-
-$rules = array(
-  new Checked($invalidMessage = '', $negate = false)
-);
-
-```
-
-### Arguments:
-
-* **$invalidMessage** (optional/string): Message that will describe the validation error.
-* **$negate** (optional/bool): If `true` rule will be negated. Default: `false`.
-
-### Description:
-
-Checks if the checkbox is checked or not.
-
-### Invalid when:
-
-Checkbox is left unchecked when `$negate` is set to `false`.
-
-## Email
+# Email
 
 ```
 <?php
@@ -58,25 +37,31 @@ Checkbox is left unchecked when `$negate` is set to `false`.
 use Formjack\Rule\Email;
 
 $rules = array(
-  new Email($invalidMessage = '', $negate = false)
+	new Email($invalidMessage, $negate)
 );
 
 ```
 
-### Arguments:
+## Description:
 
-* **$invalidMessage** (optional/string): Message that will describe the validation error.
-* **$negate** (optional/bool): If `true` rule will be negated. Default: `false`.
+Checks if the given value is a valid email address.
 
-### Description:
+## Parameters:
 
-Checks if the value is a valid email or not.
+* **$invalidMessage** *(string) (optional)*  
+Message that will describe the validation error.  
+Default: `''`
 
-### Invalid when:
+* **$negate** *(bool) (optional)*  
+Inverse logic.  
+Default: `false`
 
-Value is not a valid email if the `$negate` is set to `false`.
+## Returns:
 
-## Numeric
+Returns `true` if the given value is a valid email address. Returns `false` otherwise.  
+**NOTE**: If `$negate` is set to `true` return value will be negated.
+
+# Numeric
 
 ```
 <?php
@@ -84,25 +69,30 @@ Value is not a valid email if the `$negate` is set to `false`.
 use Formjack\Rule\Numeric;
 
 $rules = array(
-  new Numeric($invalidMessage = '', $negate = false)
+	new Numeric($invalidMessage, $negate)
 );
-
 ```
 
-### Arguments:
+## Description
 
-* **$invalidMessage** (optional/string): Message that will describe the validation error.
-* **$negate** (optional/bool): If `true` rule will be negated. Default: `false`.
+Checks whether the given value is a valid number.
 
-### Description:
+## Parameters
 
-Checks whether the field value is a number or a numeric string.
+* **$invalidMessage** *(string) (optional)*  
+Message that will describe the validation error.  
+Default: `''`
 
-### Invalid when:
+* **$negate** *(bool) (optional)*  
+Inverse logic.  
+Default: `false`
 
-Value is not a number or numeric string when `$negate` is set to `false`.
+## Returns
 
-## Length
+Returns `true` if the given value is a valid number. Returns `false` otherwise.  
+**NOTE**: If `$negate` is set to `true` return value will be negated.
+
+# Length
 
 ```
 <?php
@@ -110,28 +100,42 @@ Value is not a number or numeric string when `$negate` is set to `false`.
 use Formjack\Rule\Length;
 
 $rules = array(
-  new Length($min = null, $max = null, $inclusive = false, $invalidMessage = '', $negate = false)
+	new Length($min, $max, $inclusive, $invalidMessage, $negate)
 );
-
 ```
 
-### Arguments:
+## Description:
 
-* **$min** (optional/int): Minimum length
-* **$max** (optional/int): Maximum length
-* **$inclusive** (optional/bool): Min and max value are included (turns `>` and `<` into `>=` and `<=`)
-* **$invalidMessage** (optional/string): Message that will describe the validation error.
-* **$negate** (optional/bool): If `true` rule will be negated. Default: `false`.
+Checks whether the length of a given value is within defined range.
 
-### Description:
+## Parameters:
 
-Checks whether the field value is a number or a numeric string.
+* **$min** *(int|null) (optional)*  
+Min length. If `null`, validator will not validate min length.  
+Default: `null`
 
-### Invalid when:
+* **$max** *(int|null) (optional)*  
+Max length. If `null`, validator will not validate max length.  
+Default: `null`
 
-Value length is not within given range when `$negate` is set to `false`.
+* **$inclusive** *(bool) (optional)*  
+Allow for the value to me equal to `min` and `max` values.   
+Default: `false`
 
-## CompanyVAT
+* **$invalidMessage** *(string) (optional)*  
+Message that will describe the validation error.  
+Default: `''`
+
+* **$negate** *(bool) (optional)*  
+Inverse logic.  
+Default: `false`
+
+## Returns:
+
+Returns `true` if the length of a given value is within defined range. Returns `false` otherwise.  
+**NOTE**: If `$negate` is set to `true` return value will be negated.
+
+# CompanyVAT
 
 ```
 <?php
@@ -139,43 +143,88 @@ Value length is not within given range when `$negate` is set to `false`.
 use Formjack\Rule\CompanyVAT;
 
 $rules = array(
-  new CompanyVAT($countryCode, $invalidMessage = '', $negate = false)
+	new CompanyVAT($countryCode, $invalidMessage, $negate)
 );
-
 ```
 
-### Arguments:
+## Description:
 
-* **$countryCode** (required/string): Country code. List of avaliable countries can be found here: http://ec.europa.eu/taxation_customs/vies/
-* **$invalidMessage** (optional/string): Message that will describe the validation error.
-* **$negate** (optional/bool): If `true` rule will be negated. Default: `false`.
+Checks whether the given values is a valid company VAT number.
 
-### Description:
+## Parameters:
 
-Checks if the value is empty or not.
+* **$countryCode** *(string) (required)*  
+Country code. List of avaliable countries can be found here: http://ec.europa.eu/taxation_customs/vies/
 
-### Invalid when:
+* **$invalidMessage** *(string) (optional)*  
+Message that will describe the validation error.  
+Default: `''`
 
-Value is not a valid company VAT number when `$negate` is set to `false`.
+* **$negate** *(bool) (optional)*  
+Inverse logic.  
+Default: `false`
 
-## When
+## Returns:
+
+Returns `true` if the given value is a valid company VAT number. Returns `false` otherwise.  
+**NOTE**: If `$negate` is set to `true` return value will be negated.
+
+# Checked
+
+```
+<?php
+
+use Formjack\Rule\Checked;
+
+$rules = array(
+	new Checked($invalidMessage, $negate)
+);
+```
+
+## Description:
+
+Checks whether the checkbox is checked or not.
+
+## Parameters:
+
+* **$invalidMessage** *(string) (optional)*  
+Message that will describe the validation error.  
+Default: `''`
+
+* **$negate** *(bool) (optional)*  
+Inverse logic.  
+Default: `false`
+
+## Returns:
+
+Returns `true` if the checkbox is checked. Returns `false` otherwise.  
+**NOTE**: If `$negate` is set to `true` return value will be negated.
+
+# When
 
 ```
 <?php
 
 use Formjack\Rule\When;
 
-$rules = array(
-  new When(callable $condition = function ($values) { ... }, array $children = array())
-);
+$condition = function($values) {
+	// logic
+}
 
+$rules = array(
+	new When($condition, $children)
+);
 ```
 
-### Arguments:
+## Description:
 
-* **$condition** (required/callable): Callable function that returns eather true of false. If `true`, rules defined in the second param will be taken into account during the validation. If `false`, rules defined in the second param won't be taken into account during the validation. Callable function will receive `$values` array in which values of all submitted field can be found.
-* **$children** (optional/array): Array of child rules that will be used in the validation process only if the `$condition` function returns `true`.
+Conditional validation.
 
-### Description:
+## Parameters:
 
-Conditional validation rule.
+* **$condition** *(callable) (required)*  
+Callable function that returns a boolean value. If return value is `true` rules defined within the second parameter will be taken into account during the validation. If return value is `false` rules defined within the second parameter won't be taken into account during the validation. Callable function always recieves array of form field values as it's first parameter.  
+
+* **$children** *(array) (optional)*  
+Array of rules that will be used in the validation process if the `$condition` function returns `true`.  
+Default: `array()`
