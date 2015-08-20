@@ -1,4 +1,4 @@
-# List of available fields:
+# List of available rules:
 
 * [NotEmpty](#notempty)
 * [Email](#email)
