@@ -40,6 +40,10 @@ Default: `array()`
 
 ## Available options:
 
+* **label** *(string)*  
+Field label.  
+Default: `''`
+
 * **value** *(string)*  
 Initial field value.  
 Default: `''`
@@ -75,6 +79,10 @@ Default: `array()`
 
 ## Available options:
 
+* **label** *(string)*  
+Field label.  
+Default: `''`
+
 * **value** *(string)*  
 Initial field value.  
 Default: `''`
@@ -107,6 +115,10 @@ Array of validation rules
 Default: `array()`
 
 ## Available options:
+
+* **label** *(string)*  
+Field label.  
+Default: `''`
 
 * **value** *(string)*  
 Initial field value.  
@@ -141,6 +153,10 @@ Default: `array()`
 
 ## Available options:
 
+* **label** *(string)*  
+Field label.  
+Default: `''`
+
 * **value** *(string)*  
 Initial field value.  
 Default: `''`
@@ -174,6 +190,10 @@ Default: `array()`
 
 ## Available options:
 
+* **label** *(string)*  
+Field label.  
+Default: `''`
+
 * **value** *(string)*  
 Initial field value.  
 Default: `''`
@@ -206,6 +226,10 @@ Array of validation rules
 Default: `array()`
 
 ## Available options:
+
+* **label** *(string)*  
+Field label.  
+Default: `''`
 
 * **multiselect** *(bool)*  
 Enable/disable multiselect.  
@@ -248,6 +272,10 @@ Default: `array()`
 
 ## Available options:
 
+* **label** *(string)*  
+Field label.  
+Default: `''`
+
 * **multiselect** *(bool)*  
 Enable/disable multiselect.  
 Default: `false`
@@ -284,6 +312,10 @@ Array of validation rules
 Default: `array()`
 
 ## Available options:
+
+* **label** *(string)*  
+Field label.  
+Default: `''`
 
 * **multiselect** *(bool)*  
 Enable/disable multiselect.  
@@ -322,6 +354,10 @@ Default: `array()`
 
 ## Available options:
 
+* **label** *(string)*  
+Field label.  
+Default: `''`
+
 * **multiselect** *(bool)*  
 Enable/disable multiselect.  
 Default: `false`
@@ -359,6 +395,10 @@ Default: `array()`
 
 ## Available options:
 
+* **label** *(string)*  
+Field label.  
+Default: `''`
+
 * **value** (bool)  
 Initial value.  
 Default: `false`
@@ -391,6 +431,10 @@ Array of validation rules
 Default: `array()`
 
 ## Available options:
+
+* **label** *(string)*  
+Field label.  
+Default: `''`
 
 * **choices** *(array)*  
 Array of `'key' => 'value'` pairs where key represents the value that will be submited while value represents the choice label.  
@@ -428,6 +472,10 @@ Array of validation rules
 Default: `array()`
 
 ## Available options:
+
+* **label** *(string)*  
+Field label.  
+Default: `''`
 
 * **choices** *(array)*  
 Array of `'key' => 'value'` pairs where key represents the value that will be submited while value represents the choice label.  
