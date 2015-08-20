@@ -1,4 +1,4 @@
-# List of available fields
+# List of available fields:
 
 * [TextField](#textfield) - simple text field
 * [EmailField](#emailfield) - simple email field
