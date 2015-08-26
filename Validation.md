@@ -294,7 +294,7 @@ Returns `true` if the checkbox is checked. Returns `false` otherwise.
 ### Usage:
 
 ```
-<?php $rule = new Formjack\Rule\When($condition, $children); ?>
+<?php $rule = new Formjack\Rule\When($condition, $rules); ?>
 ```
 
 ### Example:
@@ -330,6 +330,6 @@ Conditional validation rule.
 * **$condition(array $data)** *(callable) (required)*  
 Callable function that returns a boolean value. If return value is equal to `true` rules defined within the second parameter will be taken into account during the validation process. If return value is equal to `false` rules defined within the second parameter won't be taken into account during the validation process. Formjack will pass a `$data` parameter to each callable `$condition` so that you can access field values from within the function.
 
-* **$children** *(array) (optional)*  
+* **$rules** *(array) (optional)*  
 Array of rules that will be used in the validation process if the callable `$condition` returns `true`.  
 Default: `array()`
