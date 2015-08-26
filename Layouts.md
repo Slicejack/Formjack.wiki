@@ -13,7 +13,7 @@ In order to use a layout you will first need to create a new Formjack\Form insta
 
 use Formjack\Form;
 
-$form = new Form();
+$form = new Form( /* ... */ );
 ```
 
 After that you can apply a custom or a build in layout simply by calling the setLayout() method and passing in the layout instance.
