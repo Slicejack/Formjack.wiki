@@ -25,7 +25,7 @@ After that you can apply a custom or a build in layout simply by calling the set
 
 use My\App\CustomLayout;
 
-$form = new Form();
+$form = new Form( /* ... */ );
 $form->setLayout(new CustomLayout())
 ```
 
