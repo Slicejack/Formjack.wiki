@@ -1,4 +1,4 @@
-# Available fields:
+## Available fields:
 
 * [TextField](#textfield) - simple text input field
 * [EmailField](#emailfield) - simple email input field
@@ -13,19 +13,21 @@
 * [CheckboxGroup](#checkboxgroup) - group (collection) of checkbox elements
 * [RadioGroup](#radiogroup) - group (collection) of radio elements
 
-# TextField
+## TextField
 
-## Usage:
+### Usage:
 
 ```
 <?php
 
 use Formjack\Field\TextField;
 
+// ...
+
 $form->addField(new TextField($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -34,7 +36,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field label.  
@@ -52,19 +54,21 @@ Default: `array()`
 Array of validation rules  
 Default: `array()`
 
-# EmailField
+## EmailField
 
-## Usage:
+### Usage:
 
 ```
 <?php
 
 use Formjack\Field\EmailField;
 
+// ...
+
 $form->addField(new EmailField($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -73,7 +77,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field label.  
@@ -91,17 +95,19 @@ Default: `array()`
 Array of validation rules  
 Default: `array()`
 
-# NumberField
+## NumberField
 
 ```
 <?php
 
 use Formjack\Field\NumberField;
 
+// ...
+
 $form->addField(new NumberField($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -110,7 +116,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field label.  
@@ -128,17 +134,19 @@ Default: `array()`
 Array of validation rules  
 Default: `array()`
 
-# PasswordField
+## PasswordField
 
 ```
 <?php
 
 use Formjack\Field\PasswordField;
 
+// ...
+
 $form->addField(new PasswordField($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -147,7 +155,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field label.  
@@ -165,17 +173,19 @@ Default: `array()`
 Array of validation rules  
 Default: `array()`
 
-# TextareaField
+## TextareaField
 
 ```
 <?php
 
 use Formjack\Field\TextareaField;
 
+// ...
+
 $form->addField(new TextareaField($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -184,7 +194,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field label.  
@@ -202,17 +212,19 @@ Default: `array()`
 Array of validation rules  
 Default: `array()`
 
-# SelectField
+## SelectField
 
 ```
 <?php
 
 use Formjack\Field\SelectField;
 
+// ...
+
 $form->addField(new SelectField($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -221,7 +233,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field label.  
@@ -251,17 +263,19 @@ Default: `false`
 Array of validation rules  
 Default: `array()`
 
-# CountrySelectField
+## CountrySelectField
 
 ```
 <?php
 
 use Formjack\Field\CountrySelectField;
 
+// ...
+
 $form->addField(new CountrySelectField($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -270,7 +284,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field label.  
@@ -296,17 +310,19 @@ Default: `false`
 Array of validation rules  
 Default: `array()`
 
-# StateSelectField
+## StateSelectField
 
 ```
 <?php
 
 use Formjack\Field\StateSelectField;
 
+// ...
+
 $form->addField(new StateSelectField($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -315,7 +331,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field label.  
@@ -341,17 +357,19 @@ Default: `false`
 Array of validation rules  
 Default: `array()`
 
-# ProvinceSelectField
+## ProvinceSelectField
 
 ```
 <?php
 
 use Formjack\Field\ProvinceSelectField;
 
+// ...
+
 $form->addField(new ProvinceSelectField($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -360,7 +378,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field label.  
@@ -386,17 +404,19 @@ Default: `false`
 Array of validation rules  
 Default: `array()`
 
-# CheckboxField
+## CheckboxField
 
 ```
 <?php
 
 use Formjack\Field\CheckboxField;
 
+// ...
+
 $form->addField(new CheckboxField($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -405,7 +425,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field label.  
@@ -423,17 +443,19 @@ Default: `array()`
 Array of validation rules  
 Default: `array()`
 
-# CheckboxGroup
+## CheckboxGroup
 
 ```
 <?php
 
 use Formjack\Field\CheckboxGroup;
 
+// ...
+
 $form->addField(new CheckboxGroup($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -442,7 +464,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field group label.  
@@ -464,17 +486,19 @@ Default: `array()`
 Array of validation rules  
 Default: `array()`
 
-# RadioGroup
+## RadioGroup
 
 ```
 <?php
 
 use Formjack\Field\RadioGroup;
 
+// ...
+
 $form->addField(new RadioGroup($name, $options));
 ```
 
-## Parameters:
+### Parameters:
 
 * **$name** *(string) (required)*  
 Field name
@@ -483,7 +507,7 @@ Field name
 Array of field options  
 Default: `array()`
 
-## Available options:
+### Available options:
 
 * **label** *(string)*  
 Field group label.  
